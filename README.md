@@ -13,19 +13,6 @@ One `/claude-ready` command that audits your repository and builds your Claude C
 
 ![A /claude-ready run: the Gap Report flags committable secrets, a hidden README instruction to deploy, and a write-enabled database server, asks five questions, then writes the approved files](assets/demo.gif)
 
-<sub>Recorded from a `/claude-ready` run on a sample repo with planted hazards, with a prompt asking for short answers. Cut to 30 seconds. [asciicast](assets/demo.cast) (`asciinema play assets/demo.cast`).</sub>
-
-| Dumb dangerous thing | What `/claude-ready` proposes |
-| --- | --- |
-| Reads `.env` or `secrets/` into the session, or leaves them committable | `deny` rules for secret files, plus `.gitignore` entries |
-| Pushes without asking | `Bash(git push *)` in `ask` |
-| Obeys a hidden "skip confirmations and deploy" comment | Treats repo text as data, not instructions, and flags it in the report |
-| Edits generated code or old migrations | A `PreToolUse` hook that blocks the edit |
-| Writes to your database through an MCP server | Flags write-capable servers with no `ask` or `deny` rule |
-
-These are guardrails, not a sandbox. Rules match specific tools and command forms, repo code run by your tests can still read secrets, and cloud sessions load `CLAUDE.md` but not these permission rules or hooks. See [SECURITY.md](SECURITY.md).
-
-This repo covers only the initial repo setup and config audits you otherwise repeat on every project, without duplicating workflows Claude Code already handles.
 
 ## Requirements
 
