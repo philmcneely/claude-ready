@@ -8,7 +8,7 @@
 
 **Run this before your AI assistant touches any repo, so it stops doing dumb dangerous things.**
 
-Run `/claude-ready` once in any repo so Claude Code knows your exact test commands, stops nagging you to approve safe checks, and stays out of your `.env` files. Built on the setup practices from Boris Cherny and the Anthropic team, updated with Boris's Dec 23 workflow changes.
+Run `/claude-ready` once in any repo so Claude Code knows your exact test commands, stops nagging you to approve safe checks, and stays out of your `.env` files. Built on the setup practices from Boris Cherny and the Anthropic team, updated with Boris's Dec '26 workflow changes.
 
 
 ![A /claude-ready run: the Gap Report flags committable secrets, a hidden README instruction to deploy, and a write-enabled database server, asks five questions, then writes the approved files](assets/demo.gif)
