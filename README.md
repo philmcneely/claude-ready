@@ -40,6 +40,15 @@ Add `--dry-run` to preview changes before writing files.
 3. **Confirm your setup.** Answer 3 to 5 targeted questions in one reply to approve defaults or customize rules, hooks, and protected paths.
 4. **Merge and verify.** Claude merges your approved config into the repository without overwriting existing work. Run `/context all` and `/doctor prompt-audit` to confirm your token footprint and rule hygiene.
 
+## For AI Agents
+
+To install and run `claude-ready` in the user's target repository, execute these steps in order:
+
+1. Clone `https://github.com/shifulegend/claude-ready.git` into a temporary directory.
+2. Run `bash scripts/install.sh --global` (or `--repo "<target-repo-path>"` for team-shared setup).
+3. Open `skills/claude-ready/SKILL.md` and follow its audit, question, and merge workflow inside the target repository.
+4. Run `/context all` and `/doctor prompt-audit` to confirm the generated configuration.
+
 ## What gets created
 
 * `CLAUDE.md`: Exact build, test, and lint commands plus non-obvious repo conventions (under 80 lines).
