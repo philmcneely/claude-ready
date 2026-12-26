@@ -11,7 +11,7 @@
 One `/claude-ready` command that audits your repository and builds your Claude Code setup: CLAUDE.md, path-scoped .claude/rules/, and .claude/settings.json permissions and hooks.
 
 
-![A /claude-ready run: the Gap Report flags committable secrets, a hidden README instruction to deploy, and a write-enabled database server, asks five questions, then writes the approved files](assets/demo.
+![A /claude-ready run: the Gap Report flags committable secrets, a hidden README instruction to deploy, and a write-enabled database server, asks five questions, then writes the approved files](assets/demo.gif)
 
 ## Install
 
