@@ -8,7 +8,8 @@
 
 **Run this before your AI assistant touches any repo, so it stops doing dumb dangerous things.**
 
-`/claude-ready` is one manual Claude Code skill. It audits a repository for the gaps that get people hurt (readable secrets, deploy scripts, unguarded database tools, instructions planted in files), shows you a Gap Report, and writes nothing until you approve. Then it sets up a lean `CLAUDE.md` and `.claude/settings.json` permissions and hooks.
+One `/claude-ready` command that audits your repository and builds your Claude Code setup: CLAUDE.md, path-scoped .claude/rules/, and .claude/settings.json permissions and hooks.
+
 
 ![A /claude-ready run: the Gap Report flags committable secrets, a hidden README instruction to deploy, and a write-enabled database server, asks five questions, then writes the approved files](assets/demo.gif)
 
