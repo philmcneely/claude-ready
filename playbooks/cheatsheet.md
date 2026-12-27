@@ -75,10 +75,10 @@ git status | claude -p "Flag risky uncommitted changes" \
 
 What cloud threads, cloud sessions, and scheduled tasks load from the repo:
 
-| Loaded | Not loaded |
-| --- | --- |
-| `CLAUDE.md`, `.claude/CLAUDE.md`, `.claude/rules/` (path-scoped rules load when matching files are read) | `.mcp.json` servers (use claude.ai connectors instead) |
-| Skills, agents, and commands committed under `.claude/` | `.claude/settings.json` permission rules, hooks, and `env` |
+| Loaded | Loaded only with one repo, outside Projects threads | Not loaded |
+| --- | --- | --- |
+| `CLAUDE.md`, `.claude/CLAUDE.md`, `.claude/rules/` (path-scoped rules load when matching files are read) | `.mcp.json` servers (otherwise use claude.ai connectors) | `.claude/settings.json` `allow` rules (they need workspace trust) |
+| Skills, agents, and commands committed under `.claude/` | `.claude/settings.json` hooks, `env`, and `deny`/`ask` rules | |
 
 So put rules that must hold everywhere in `CLAUDE.md`, set secrets and network access in the cloud environment (never in the repo), and give cloud work only the connectors it needs.
 

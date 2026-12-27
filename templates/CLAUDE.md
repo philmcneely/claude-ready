@@ -1,5 +1,5 @@
 <!-- Keep under 200 lines. Only include facts Claude cannot infer by reading the codebase. -->
-<!-- Cloud sessions, Projects threads, and scheduled tasks read this file but skip .claude/settings.json rules and hooks, so put rules that must hold everywhere here. -->
+<!-- Projects threads and cloud sessions with several repos read this file but skip .claude/settings.json rules and hooks, so put rules that must hold everywhere here. -->
 <!-- Every six months, delete what newer models no longer need and add back only rules for failures that recur. -->
 
 # Commands
